@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Carta</title>
+</head>
+<body>
+    <div class="estrellas"></div>
+   <audio id="musica" loop>
+<source src="Joji.mp3" type="audio/mpeg">
+</audio>
+    <h1 class="titulo">Hola mi amor </h1>
+    <h2>Solo queria decirte que me siento muy feliz estando contigo eres el amor y el hombre de mi vida
+        yo se que casi siempre te digo lo mismo en mis cartas pero es la verdad eres el amor de mi vida
+        namas que ahora te lo digo desde una pagina de HTML
+    </h2>
+    <h2>De verdad no sabes cuanto te amo y ahora que ya casi cumplimos un añito con dos meses me siento muuuuy feliz,
+        me alegra mucho que este añito estemos juntos de vrdad que te amo demasiado 
+    </h2>
+    
+   
+    <div class="Contenedo"> 
+        <img class="fot" src="Foto1.jpeg" alt="Foto1">
+
+        <h2 >Amo cada momento a tu lado y aun que hay veces que nos enojamos sin raon te juro que yo no podria estar sin ti ni un solo momento 
+        te AMOOOOO demasiado como para estar sin ti yo te amo demasiado amor de mi alma. Espero que toda la vida estemos juntos  y que sigamos compartiendo todos los 
+        bellos momentos juntos, de verdad que dentro de mis mas grandes deseos y metas esta casarme y formar una familia contigon puedo imaginarme una vida sin ti, sin tu amor 
+        te amo demasiado corazon de melocoton 
+    </h2>
+    <h2>AMOOOOOR PRESIONAAA LA FOTOOOOOOOOOOO</h2>
+    <H2>TE AMOOOOOO MILLONEEEES</H2>
+</div>
+<script>
+
+const foto = document.querySelector(".fot");
+const musica = document.getElementById("musica");
+
+foto.addEventListener("click", function(e){
+
+    // reproducir musica
+    musica.play();
+
+    // crear corazones
+    for(let i=0;i<8;i++){
+
+        const corazon = document.createElement("div");
+        corazon.classList.add("corazon");
+        corazon.innerHTML = "❤️";
+
+        corazon.style.left = e.pageX + "px";
+        corazon.style.top = e.pageY + "px";
+
+        document.body.appendChild(corazon);
+
+        setTimeout(()=>{
+            corazon.remove();
+        },1000);
+    }
+
+});
+
+</script>
+</body>
+</html>
